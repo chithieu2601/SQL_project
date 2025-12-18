@@ -1,0 +1,12 @@
+---
+:id: 266984258
+:submitters:
+- :name: Chi Thieu
+  :email: chithieu@email.arizona.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2024-09-13 05:29:52.597092000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2024-09-12 22:29:52.597092000 Z
+:status: processed
+:score: 95.0
